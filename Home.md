@@ -1,12 +1,12 @@
 # Keybindings
 
-- `Mod+Shift+Enter` : Spawn terminal  
+- `Mod+Enter` : Spawn terminal  
 - `Mod+q` : Close window  
 - `Mod+Shift+d` : rofi (app launcher)  
 - `Mod+p` : dmenu (app launcher)  
 - `Mod+j/k` : Cycle thru widows by their stack order  
 - `Mod+Shift+j/k` : Move window in the stack order  
-- `Mod+Enter` : Make selected window the master (or switch master with the 2nd)  
+- `Mod+Shift+Enter` : Make selected window the master (or switch master with the 2nd)  
 - `Mod+h/l` : Change width of master window  
 - `Mod+Ctrl+g` : Toggle gaps  
 - `Mod+Shift+Space` : Make a window float (move and resize with Mod+left/right click)  
