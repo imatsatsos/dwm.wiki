@@ -13,7 +13,7 @@
 - `Mod+Shift+s` : Toggle a window "sticky"  
 - `Mod+b` : Toggle status-bar  
 - `Mod+f` : Toggle window fullscreen  
-- `Alt+Tab` : alt-tabber  
+- `Mod+Tab` : Go to previous tag  
 
 ### Window layouts
 - `Mod+t` : Tiling mode (default)  
@@ -29,7 +29,7 @@
 - `Mod+(Number)` : Go to that number tag  
 - `Mod+Shift+(Number)` : Send window to that tag  
 - `Mod+Ctrl+(Number)` : Toggle selection of tags  
-- `Mod+Ctrl+(Number)` : Send window to additional tags  
+- `Mod+Ctrl+Shift+(Number)` : Send window to additional tags  
 
 ### System
 - `Mod+Control+l` : Lock screen  
